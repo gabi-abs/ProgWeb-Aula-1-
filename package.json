@@ -1,0 +1,8 @@
+{
+  "name": "aula-1",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "Node server.js"
+  }
+}
